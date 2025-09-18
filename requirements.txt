@@ -1,0 +1,20 @@
+
+# Requisitos del proyecto de análisis de datos
+
+# Núcleo científico
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+
+# Jupyter y entorno interactivo
+jupyter >= 1.0
+jupyterlab >= 4.0
+ipykernel>=6.30
+ipywidgets>=8.0
+
+# Machine Learning
+scikit-learn>=1.4
+
+# Formateo y estilo
+black>=24.3
